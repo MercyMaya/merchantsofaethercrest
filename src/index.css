@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0E1A1C;
+}
+html, body, #root { height: 100%; }
+body { background: var(--bg); color: #e5e7eb; font-family: Inter, system-ui, sans-serif; }

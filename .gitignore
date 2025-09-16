@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# production
+dist/
+
+# misc
+.DS_Store
+.vscode/
+
+# env
+.env
+.env.*
